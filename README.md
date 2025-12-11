@@ -82,6 +82,9 @@ We'll be adding these features as drop-in plugins for the npm package in the fut
 
 ## Quick start
 
+**Prerequisite:** Excalidraw requires **Node.js 18 or higher** to run or build the repository locally. Older Node versions can cause installation or build errors.
+
+
 **Note:** following instructions are for installing the Excalidraw [npm package](https://www.npmjs.com/package/@excalidraw/excalidraw) when integrating Excalidraw into your own app. To run the repository locally for development, please refer to our [Development Guide](https://docs.excalidraw.com/docs/introduction/development).
 
 Use `npm` or `yarn` to install the package.
